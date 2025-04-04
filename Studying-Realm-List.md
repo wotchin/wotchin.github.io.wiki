@@ -1,2 +1,4 @@
 - Disaggregated Database Systems
+  - RDMA
+  - CXL
 - GPU Databases
