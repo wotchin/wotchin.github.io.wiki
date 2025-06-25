@@ -2,3 +2,9 @@
   - RDMA
   - CXL
 - GPU Databases
+  - Arch
+    - Efficiently Processing Joins and Grouped Aggregations on GPUs
+    - H-Rocks: CPU-GPU accelerated Heterogeneous RocksDB on Persistent Memory
+- Co-design
+  - with OS:
+    - Practical DB-OS Co-Design with Privileged Kernel Bypass
