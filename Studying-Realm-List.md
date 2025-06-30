@@ -11,3 +11,9 @@
 - Cloud Native Database
   - [Cloud-native database: a survey @VLDB'22](https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/tutorial-cloud-naitve-databases.pdf)
   - GaussDB: A Cloud-Native Multi-Primary Database with Compute-Memory-Storage Disaggregation
+- Vector Database
+  - Quake: Adaptive Indexing for Vector Search
+- Unstructured data analysis
+  - cedar: Composable and Optimized Machine Learning Input Data Pipelines
+- PG.dev
+  - [2025](https://2025.pgconf.dev/schedule.html)
