@@ -10,3 +10,4 @@
     - Practical DB-OS Co-Design with Privileged Kernel Bypass
 - Cloud Native Database
   - [Cloud-native database: a survey @VLDB'22](https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/tutorial-cloud-naitve-databases.pdf)
+  - GaussDB: A Cloud-Native Multi-Primary Database with Compute-Memory-Storage Disaggregation
