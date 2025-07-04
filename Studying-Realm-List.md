@@ -4,25 +4,47 @@
     - A CXL-Powered Database System: Opportunities and Challenges
   - Persistent Memory
     - Persistent Memory Disaggregation for Cloud-Native Relational Databases
+  - DPU
+    - DFlush: DPU-Offloaded Flush for Disaggregated LSM-based Key-Value Stores
 - GPU Databases
   - Arch
     - Efficiently Processing Joins and Grouped Aggregations on GPUs
     - H-Rocks: CPU-GPU accelerated Heterogeneous RocksDB on Persistent Memory
+    - cuMatch: A GPU-based memory-efficient worst-case optimal join processing method for subgraph queries with complex patterns
 - Co-design
   - with OS:
+    - BPF-DB: A Kernel-Embedded Transactional Database Management System For eBPF Applications
     - Practical DB-OS Co-Design with Privileged Kernel Bypass
+    - Rapid Data Ingestion through DB-OS Co-design
 - Cloud Native Database
-  - [Cloud-native database: a survey @VLDB'22](https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/tutorial-cloud-naitve-databases.pdf)
-  - GaussDB: A Cloud-Native Multi-Primary Database with Compute-Memory-Storage Disaggregation
-  - PolarDB Serverless: A Cloud Native Database for Disaggregated Data Centers
-  - Towards Cost-Effective and Elastic Cloud Database Deployment via Memory Disaggregation
-  - PolarDB-X: An Elastic Distributed Relational Database for Cloud-Native Applications
-  - PolarDB-SCC: A Cloud-Native Database Ensuring Low Latency for Strongly Consistent Reads
-  - [PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory.](https://zhangyingqiang.com/paper/PolarDB_Multi_Primary.pdf)
-  - [Towards a Shared-storage-based Serverless Database Achieving Seamless Scale-up and Read Scale-out.](https://zhangyingqiang.com/paper/PolarDB_Serverless_shared_storage.pdf)
-  - Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases
+  - Overall
+    - [Cloud-native database: a survey @VLDB'22](https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/tutorial-cloud-naitve-databases.pdf)
+    - CloudJump II: Optimizing Cloud Databases for Shared Storage
+  - GaussDB
+    - GaussDB: A Cloud-Native Multi-Primary Database with Compute-Memory-Storage Disaggregation
+  - Alibaba ADB
+    - Flux: Unifying Heterogeneous Infrastructure for Alibaba AnalyticDB
+    - AnalyticDB: Real-time OLAP Database System at Alibaba Cloud
+  - Alibaba PolarDB
+    - Eigen+: Memory Over-Subscription for Alibaba Cloud Databases
+    - PolarDB Serverless: A Cloud Native Database for Disaggregated Data Centers
+    - Towards Cost-Effective and Elastic Cloud Database Deployment via Memory Disaggregation
+    - PolarDB-X: An Elastic Distributed Relational Database for Cloud-Native Applications
+    - PolarDB-SCC: A Cloud-Native Database Ensuring Low Latency for Strongly Consistent Reads
+    - [PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory.](https://zhangyingqiang.com/paper/PolarDB_Multi_Primary.pdf)
+    - [Towards a Shared-storage-based Serverless Database Achieving Seamless Scale-up and Read Scale-out.](https://zhangyingqiang.com/paper/PolarDB_Serverless_shared_storage.pdf)
+    - Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases
+  - Alibaba Others
+    - Search Anything: Algorithm Trends of Alibaba Cloud AI Search
+  - Oceanbase
+    - MaLT: A Framework for Managing Large Transactions in OceanBase
+  - Tencent
+    - TXSQL: Lock Optimizations Towards High Contented Workloads
 - Vector Database
+  - Accelerating Graph Indexing for ANNS on Modern CPUs
   - Quake: Adaptive Indexing for Vector Search
+  - Practical and Asymptotically Optimal Quantization of High-Dimensional Vectors in Euclidean Space for Approximate Nearest Neighbor Search
+  - Fast Approximate Similarity Join in Vector Databases
 - Unstructured data analysis
   - cedar: Composable and Optimized Machine Learning Input Data Pipelines
   - Frequency-Store: Scaling Image AI by A Column-Store for Images
@@ -30,5 +52,37 @@
   - [2025](https://2025.pgconf.dev/schedule.html)
 - Transaction
   - Fifty Years of Transaction Processing Research
+- B-Tree Family
+  - Buffered Persistence in B+ Trees
+  - B-Trees Are Back: Engineering Fast and Pageable Node Layouts
 - LSM-tree
+  - Disco: A Compact Index for LSM-trees
   - How to Grow an LSM-tree? Towards Bridging the Gap Between Theory and Practice
+  - Rethinking The Compaction Policies in LSM-trees
+  - NEXT: A New Secondary Index Framework for LSM-based Data Storage
+  - Optimizing LSM-trees via Active Learning
+- Query Optimization
+  - LpBound: Pessimistic Cardinality Estimation Using Lp-Norms of Degree Sequences
+  - Are database system researchers making correct assumptions about transaction workloads?
+  - How Good are Learned Cost Models, Really? Insights from Query Optimization Tasks
+  - Debunking the Myth of Join Ordering: Toward Robust SQL Analytics
+  - Yannakakis+: Practical Acyclic Query Evaluation with Theoretical Guarantees
+  - Enterprise Application-Database Co-Innovation for Hybrid Transactional/Analytical Processing: A Virtual Data Model and Its Query Optimization Needs -
+- Query Execution
+  - Data Chunk Compaction in Vectorized Execution
+  - Including Bloom Filters in Bottom-up Optimization
+  - Boosting OLTP Performance with Per-Page Logging on NVDIMM
+  - Memento Filter: A Fast, Dynamic, and Robust Range Filter
+  - Moving on From Group Commit: Autonomous Commit Enables High Throughput and Low Latency on NVMe SSDs
+  - Low-Latency Transaction Scheduling via Userspace Interrupts: Why Wait or Yield When You Can Preempt?
+  - How DuckDB is USING KEY to Unlock Recursive Query Performance
+  - Transactional Cloud Applications: Status Quo, Challenges, and Opportunities
+  - OLTP Engines on Modern Storage Architectures
+- Data Transfer
+  - Fast and Scalable Data Transfer across Data Systems
+- Data + AI
+  - Pneuma: Leveraging LLMs for Tabular Data Representation and Retrieval in an End-to-End System
+- Other
+  - CRDV: Conflict-free Replicated Data Views
+  - Unity Catalog: Open and Universal Governance for the Lakehouse and Beyond 
+  - Rel: A Programming Language for Relational Data
