@@ -1,6 +1,9 @@
 - Disaggregated Database Systems
   - RDMA
   - CXL
+    - A CXL-Powered Database System: Opportunities and Challenges
+  - Persistent Memory
+    - Persistent Memory Disaggregation for Cloud-Native Relational Databases
 - GPU Databases
   - Arch
     - Efficiently Processing Joins and Grouped Aggregations on GPUs
@@ -11,9 +14,21 @@
 - Cloud Native Database
   - [Cloud-native database: a survey @VLDB'22](https://dbgroup.cs.tsinghua.edu.cn/ligl/papers/tutorial-cloud-naitve-databases.pdf)
   - GaussDB: A Cloud-Native Multi-Primary Database with Compute-Memory-Storage Disaggregation
+  - PolarDB Serverless: A Cloud Native Database for Disaggregated Data Centers
+  - Towards Cost-Effective and Elastic Cloud Database Deployment via Memory Disaggregation
+  - PolarDB-X: An Elastic Distributed Relational Database for Cloud-Native Applications
+  - PolarDB-SCC: A Cloud-Native Database Ensuring Low Latency for Strongly Consistent Reads
+  - [PolarDB-MP: A Multi-Primary Cloud-Native Database via Disaggregated Shared Memory.](https://zhangyingqiang.com/paper/PolarDB_Multi_Primary.pdf)
+  - [Towards a Shared-storage-based Serverless Database Achieving Seamless Scale-up and Read Scale-out.](https://zhangyingqiang.com/paper/PolarDB_Serverless_shared_storage.pdf)
+  - Unlocking the Potential of CXL for Disaggregated Memory in Cloud-Native Databases
 - Vector Database
   - Quake: Adaptive Indexing for Vector Search
 - Unstructured data analysis
   - cedar: Composable and Optimized Machine Learning Input Data Pipelines
+  - Frequency-Store: Scaling Image AI by A Column-Store for Images
 - PG.dev
   - [2025](https://2025.pgconf.dev/schedule.html)
+- Transaction
+  - Fifty Years of Transaction Processing Research
+- LSM-tree
+  - How to Grow an LSM-tree? Towards Bridging the Gap Between Theory and Practice
