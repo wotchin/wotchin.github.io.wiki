@@ -78,6 +78,7 @@
   - How DuckDB is USING KEY to Unlock Recursive Query Performance
   - Transactional Cloud Applications: Status Quo, Challenges, and Opportunities
   - OLTP Engines on Modern Storage Architectures
+  - (vectorization exectuion) Vectorization vs. Compilation in Query Execution
 - Data Transfer
   - Fast and Scalable Data Transfer across Data Systems
 - Data + AI
