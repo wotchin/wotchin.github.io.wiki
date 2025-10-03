@@ -5,10 +5,14 @@
 
 ## takeaways
 1. Proposed a new simple network architecture, the Transformer, based on attention mechanisms
-2. 
+2. Self-attention, sometimes called intra-attention is an attention mechanism relating different positions of a signel sequence in order to compute a representation of the sequence. 
 
 ## encoder-decoder architecture
+- auto-regressive, consuming the previously generated symbols as additional input when generating the next.
+- 
 
 ## transduction model
+In the paper, the authors compared with some exiting models, e.g., ByteNet and ConvS2S. In this article, we're going to elaborate on these classical innovations. 
+
 
 ## 
