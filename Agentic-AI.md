@@ -1,0 +1,21 @@
+- Agentic AI自主时间已接近10人时，并以“一年十倍”的速度增长，long-context -> AGI?
+- 2027: 极致推理的芯片架构收敛，更大的脉动阵列、灵活的低精度+混合精度、模型权重放SRAM，KV放HBM的内存架构。推理系统的趋势是联合解决“毫秒级” KV和“微秒级” 算子的两个“内存墙”。
+- 闭环的推理模型+RL+Harness，可以实现 long-context. 典型的代表，Gemini Deepthink, Poetiq的Autoregression, 改进的meta能力
+- OOD的泛化？
+-            { ------   <-synthetic data -------- }
+- pre-train -> mid-train -> RL post-train -- Test time
+- git-as-memeory
+- ReaAct
+- soul.md, agent loop, sandbox, 
+- Agent's persistent memory/files: soul.md(identity), memory.md(history), skills/db(abilities), project docs(context)
+- Agentic推理使推理具有更深、更复杂的状态性，上下文需要在多轮次、会话、代理之间持续存在。这种情况下，上下文就不再是一个负载的实现细节，而成为系统的主要矛盾。OpenClaw这种24/7 运行的自主代理，其特征是资源使用量随任务复杂度持续增加，且在多次交互间保持完整的文件系统和进程状态
+- 主动智能的性能性能瓶颈：1. 不可预测的时间，脚本执行1s, 搜索10s, HITL 分钟级 2. 不确定完成时间：不可预知请求返回时间，不可以简单地从KV中驱逐数据 3. 缓存模式打破： cache eviction 的机制不能简单套用LRU, LFU
+- KVCache是系统瓶颈，vLLM, SGLang各有特色，AMD的路线是SGLang + Triton
+- Inside vLLM: Anatomy of a High-Throughput LLM Inference System - Aleksa Gordić
+- Efficient Memory Management for Large Language Model Serving with PagedAttention
+- FlashInfer: Efficient and Customizable Attention Engine for LLM Inference Serving
+- MatX创始人的观点：极致推理芯片架构就三件事：更大的脉动阵列、灵活的低精度+混合精度、内存架构。2027年将推出业界最具吞吐+时延竞争力的芯片（TSMC），模型权重放SRAM，KV放HBM
+- Nvidia Vera-Rubin 
+  - https://blocksandfiles.com/2026/01/12/nvidias-basic-context-memory-extension-infrastructure/
+  - https://www.weka.io/blog/ai-ml/the-context-era-has-begun/
+
