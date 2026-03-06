@@ -19,3 +19,5 @@ They evaluated the performance drop due to CXL-based memory
 disaggregation using TPC-C and TPC-DS. The preliminary results
 show that there is virtually no performance drop on TPC-C due to
 prefetching, but there is 7% to 27% performance drop on TPC-DS
+
+LeanStore
